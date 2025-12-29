@@ -1,0 +1,1 @@
+file_path = "rag_venv/knowledge_base.json"

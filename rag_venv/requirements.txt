@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+langchain-text-splitters
+langchain-community
+pypdf
+python-dotenv
+azure-search-documents
+azure-storage-blob
